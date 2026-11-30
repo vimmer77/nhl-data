@@ -1,18 +1,19 @@
 Date,Start (ET),Start (PT),Away,Home,Away rest days,Away back-to-back,Away 3-in-4,Home rest days,Home back-to-back,Home 3-in-4,Away GP,Home GP,Away last starting goalie,Home last starting goalie
-2026-11-29,2:00 PM,11:00 AM,MIN,CHI,1,No,No,1,No,No,28,26,Jesper Wallstedt,Spencer Knight
-2026-11-29,5:00 PM,2:00 PM,VAN,BOS,1,No,No,1,No,No,28,25,Leevi Merilainen,Jeremy Swayman
 2026-11-30,1:00 PM,10:00 AM,OTT,NSH,1,No,Yes,1,No,Yes,28,26,Samuel Ersson,Justus Annunen
 2026-11-30,7:00 PM,4:00 PM,CAR,NYR,1,No,No,1,No,Yes,26,26,Pyotr Kochetkov,Joonas Korpisalo
 2026-11-30,7:00 PM,4:00 PM,CBJ,PIT,2,No,No,1,No,Yes,24,26,Jet Greaves,Arturs Silovs
-2026-11-30,7:30 PM,4:30 PM,CHI,WPG,0,Yes,Yes,1,No,Yes,26,28,Spencer Knight,Nico Daws
+2026-11-30,7:30 PM,4:30 PM,CHI,WPG,0,Yes,Yes,1,No,Yes,27,28,Spencer Knight,Nico Daws
 2026-11-30,7:30 PM,4:30 PM,PHI,TOR,1,No,Yes,1,No,Yes,29,28,Joseph Woll,Sergei Bobrovsky
 2026-11-30,9:30 PM,6:30 PM,MTL,UTA,1,No,No,1,No,Yes,27,28,Jakub Dobes,Sebastian Cossa
 2026-12-01,7:00 PM,4:00 PM,CGY,DET,2,No,No,2,No,No,28,26,Dustin Wolf,John Gibson
 2026-12-01,7:00 PM,4:00 PM,FLA,NYI,2,No,No,2,No,No,27,26,Akira Schmid,Ilya Sorokin
-2026-12-01,7:00 PM,4:00 PM,VAN,WSH,1,No,No,2,No,No,28,24,Leevi Merilainen,Clay Stevenson
+2026-12-01,7:00 PM,4:00 PM,VAN,WSH,1,No,No,2,No,No,29,24,Leevi Merilainen,Clay Stevenson
 2026-12-01,7:30 PM,4:30 PM,SJS,NJD,2,No,No,2,No,No,29,27,Alex Nedeljkovic,Connor Hellebuyck
-2026-12-01,8:00 PM,5:00 PM,COL,BOS,2,No,No,1,No,No,26,25,Scott Wedgewood,Jeremy Swayman
+2026-12-01,8:00 PM,5:00 PM,COL,BOS,2,No,No,1,No,No,26,26,Scott Wedgewood,Michael DiPietro
 2026-12-01,8:00 PM,5:00 PM,BUF,EDM,3,No,No,2,No,No,26,29,Ukko-Pekka Luukkonen,Devon Levi
 2026-12-01,9:40 PM,6:40 PM,DAL,SEA,2,No,No,2,No,No,26,24,Jake Oettinger,Joey Daccord
-2026-12-01,10:00 PM,7:00 PM,MIN,ANA,1,No,No,2,No,No,28,28,Jesper Wallstedt,Lukas Dostal
+2026-12-01,10:00 PM,7:00 PM,MIN,ANA,1,No,No,2,No,No,29,28,Filip Gustavsson,Lukas Dostal
 2026-12-01,10:00 PM,7:00 PM,VGK,LAK,2,No,No,2,No,No,28,24,Adin Hill,Anton Forsberg
+2026-12-02,7:30 PM,4:30 PM,TBL,MTL,3,No,No,1,No,No,26,27,Andrei Vasilevskiy,Jakub Dobes
+2026-12-02,8:00 PM,5:00 PM,PIT,STL,1,No,No,3,No,No,26,27,Arturs Silovs,Jordan Binnington
+2026-12-02,9:30 PM,6:30 PM,WPG,UTA,1,No,No,1,No,No,28,28,Nico Daws,Sebastian Cossa
