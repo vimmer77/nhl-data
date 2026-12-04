@@ -42,6 +42,7 @@ Sean Kuraly,BOS,C,Depth F,,last games,11.6,0.0,13,1,2,3,18,11.8,0.0,10,1,3,12,Ne
 Mark Kastelic,BOS,C,Depth F,,last games,10.9,0.1,27,4,5,9,32,11.0,0.1,10,1,2,12,Neutral,2 pts vs 2.8 expected in last 10; TOI -1.2 min/gm; PP -0.0 min/gm; shots/gm x1.00; shots per TOI x1.10; goals vs shooting% -0.6,82,12.6,8480355
 Matthew Poitras,BOS,C,Depth F,,last games,10.4,0.9,21,4,3,7,27,10.3,0.5,10,0,0,13,Not enough baseline,,3,12.1,8483505
 Michael Eyssimont,BOS,C,Depth F,,last games,9.4,0.1,4,1,0,1,10,9.4,0.1,4,1,1,10,Not enough games,,56,10.9,8479591
+Ivan Ivan,BOS,C,Depth F,,last season,7.5,0.1,0,0,0,0,0,,,0,0,0,0,Not enough games,,9,7.5,8483930
 Connor Clifton,BOS,D,Depth D,,last games,17.3,0.1,13,0,2,2,16,17.9,0.1,10,0,1,12,Neutral,1 pts vs 1.4 expected in last 10; TOI +0.3 min/gm; PP +0.1 min/gm; shots/gm x1.62; shots per TOI x1.59; goals vs shooting% -0.6,50,16.8,8477365
 Mason Lohrei,BOS,D,Depth D,,last games,16.7,1.7,26,3,9,12,29,17.4,1.5,10,0,6,13,Neutral,6 pts vs 3.5 expected in last 10; TOI -0.5 min/gm; PP +0.3 min/gm; shots/gm x1.31; shots per TOI x1.35; goals vs shooting% -1.6,73,16.9,8482511
 Jonathan Aspirot,BOS,D,Depth D,,last games,15.9,0.1,8,0,0,0,9,15.9,0.1,8,0,0,9,Neutral,0 pts vs 1.6 expected in last 8; TOI -0.9 min/gm; PP +0.0 min/gm; shots/gm x1.46; shots per TOI x1.54; goals vs shooting% -0.6,61,16.7,8481219
@@ -59,6 +60,7 @@ Mattias Samuelsson,BUF,D,Top-4 D,,last games,23.1,0.3,27,3,11,14,39,23.5,0.1,10,
 Conor Timmins,BUF,D,Top-4 D,,last games,18.6,0.0,12,0,2,2,11,18.3,0.0,10,0,1,10,Neutral,1 pts vs 2.2 expected in last 10; TOI -0.0 min/gm; PP -0.0 min/gm; shots/gm x0.91; shots per TOI x0.91; goals vs shooting% +0.0,39,18.8,8479982
 Josh Doan,BUF,R,Depth F,Yes,last games,14.6,2.4,27,5,5,10,48,15.0,1.8,10,2,6,16,Neutral,6 pts vs 4.7 expected in last 10; TOI -1.1 min/gm; PP +0.1 min/gm; shots/gm x0.80; shots per TOI x0.86; goals vs shooting% -0.1,82,15.9,8482659
 Ryan McLeod,BUF,C,Depth F,,last games,14.4,0.8,23,1,5,6,22,14.8,1.0,10,0,3,9,Neutral,3 pts vs 4.8 expected in last 10; TOI -2.6 min/gm; PP -0.7 min/gm; shots/gm x0.83; shots per TOI x0.98; goals vs shooting% -1.3,81,17.6,8480802
+Conor Sheary,BUF,L,Depth F,,last season,14.1,0.9,1,0,0,0,0,9.6,0.0,1,0,0,0,Not enough games,,62,14.1,8477839
 Josh Norris,BUF,C,Depth F,,last games,13.9,1.3,27,7,3,10,28,14.0,1.4,10,3,5,7,Neutral,5 pts vs 5.1 expected in last 10; TOI -1.1 min/gm; PP -1.1 min/gm; shots/gm x0.50; shots per TOI x0.54; goals vs shooting% +1.7,44,15.8,8480064
 Konsta Helenius,BUF,C,Depth F,,last games,13.0,1.0,12,1,3,4,14,13.3,1.2,10,0,3,9,Not enough baseline,,9,11.9,8484797
 Jason Zucker,BUF,L,Depth F,,last games,12.3,1.5,18,2,2,4,26,12.3,1.4,10,1,3,12,Neutral,3 pts vs 5.2 expected in last 10; TOI -2.8 min/gm; PP -1.6 min/gm; shots/gm x0.59; shots per TOI x0.73; goals vs shooting% -1.1,62,15.6,8475722
@@ -68,7 +70,6 @@ Justin Danforth,BUF,R,Depth F,,last games,9.4,0.0,8,0,0,0,3,9.4,0.0,8,0,0,3,Not 
 Sam Carrick,BUF,C,Depth F,,last games,9.4,0.0,16,0,2,2,10,8.7,0.0,10,0,1,5,Neutral,1 pts vs 2.0 expected in last 10; TOI -0.8 min/gm; PP +0.0 min/gm; shots/gm x0.50; shots per TOI x0.54; goals vs shooting% -0.6,73,10.5,8475842
 Matt Grzelcyk,BUF,D,Depth D,,last season,17.0,0.8,1,0,0,0,0,14.4,0.0,1,0,0,0,Not enough games,,69,17.0,8476891
 Olen Zellweger,BUF,D,Depth D,,last games,15.1,0.1,26,3,5,8,37,17.9,0.3,10,0,2,7,Neutral,2 pts vs 2.7 expected in last 10; TOI -2.7 min/gm; PP -0.5 min/gm; shots/gm x0.42; shots per TOI x0.50; goals vs shooting% -0.5,76,17.0,8482803
-Conor Sheary,BUF,L,Depth D,,last season,14.1,0.9,1,0,0,0,0,9.6,0.0,1,0,0,0,Not enough games,,62,14.1,8477839
 Zach Metsa,BUF,D,Depth D,,last games,12.1,0.0,19,0,3,3,11,12.5,0.0,10,0,1,8,Neutral,1 pts vs 1.7 expected in last 10; TOI +0.7 min/gm; PP -0.0 min/gm; shots/gm x1.58; shots per TOI x1.49; goals vs shooting% -0.6,43,11.0,8484305
 Louis Crevier,BUF,D,Depth D,,last games,10.5,0.0,21,0,1,1,17,12.3,0.0,10,0,0,6,Neutral,0 pts vs 1.8 expected in last 10; TOI -6.0 min/gm; PP -0.0 min/gm; shots/gm x0.44; shots per TOI x0.68; goals vs shooting% -0.3,78,17.1,8481806
 Sebastian Aho,CAR,C,Top-line C,Yes,last games,19.2,3.5,27,15,21,36,74,19.7,3.8,10,6,15,25,Hot – shooting luck,15 pts vs 10.6 expected in last 10; TOI -0.5 min/gm; PP +0.0 min/gm; shots/gm x0.96; shots per TOI x0.99; goals vs shooting% +2.1,79,19.6,8478427
@@ -331,7 +332,7 @@ Matt Kiersted,MIN,D,Depth D,,last games,16.3,0.0,21,0,2,2,20,14.4,0.0,10,0,1,8,N
 Zach Bogosian,MIN,D,Depth D,,last games,13.3,0.1,29,2,2,4,24,15.5,0.1,10,1,3,5,Neutral,3 pts vs 0.8 expected in last 10; TOI -2.4 min/gm; PP +0.0 min/gm; shots/gm x0.57; shots per TOI x0.67; goals vs shooting% +0.7,41,14.5,8474567
 David Spacek,MIN,D,Depth D,,last games,12.0,0.4,17,0,3,3,13,12.3,0.6,10,0,3,5,Not enough baseline,,2,10.8,8483766
 Dylan Larkin,MTL,C,Top-line C,Yes,last games,20.2,3.1,15,2,6,8,43,20.6,3.6,10,1,5,30,Cold – shots steady,5 pts vs 8.8 expected in last 10; TOI -0.1 min/gm; PP -0.2 min/gm; shots/gm x0.98; shots per TOI x0.98; goals vs shooting% -3.3,74,20.2,8477946
-Lane Hutson,MTL,D,Top-pair D,Yes,last games,26.8,3.1,29,5,20,25,63,25.5,3.5,10,2,7,24,Cold – shots steady,7 pts vs 10.5 expected in last 10; TOI +2.6 min/gm; PP -0.3 min/gm; shots/gm x1.39; shots per TOI x1.26; goals vs shooting% -0.1,82,23.8,8483457
+Lane Hutson,MTL,D,Top-pair D,Yes,last games,26.8,3.1,29,5,20,25,62,25.5,3.5,10,2,7,23,Cold – shots steady,7 pts vs 10.5 expected in last 10; TOI +2.6 min/gm; PP -0.3 min/gm; shots/gm x1.34; shots per TOI x1.21; goals vs shooting% -0.0,82,23.8,8483457
 Mike Matheson,MTL,D,Top-pair D,,last games,23.5,0.7,9,1,4,5,16,23.5,0.7,9,1,5,16,Neutral,5 pts vs 4.1 expected in last 9; TOI -0.7 min/gm; PP +0.4 min/gm; shots/gm x1.22; shots per TOI x1.25; goals vs shooting% +0.0,78,24.2,8476875
 Nick Suzuki,MTL,C,Top-6 F,Yes,last games,20.1,3.1,23,10,11,21,59,20.6,3.4,10,3,5,25,Cold – shots steady,5 pts vs 11.9 expected in last 10; TOI -0.7 min/gm; PP -0.5 min/gm; shots/gm x1.08; shots per TOI x1.12; goals vs shooting% -1.3,82,20.8,8480018
 Cole Caufield,MTL,R,Top-6 F,Yes,last games,18.9,2.9,29,12,9,21,86,18.6,3.3,10,0,3,23,Cold – shots down,3 pts vs 10.7 expected in last 10; TOI +0.7 min/gm; PP -0.5 min/gm; shots/gm x0.71; shots per TOI x0.69; goals vs shooting% -4.5,81,18.2,8481540
@@ -441,6 +442,7 @@ Adam Sykora,NYR,L,Depth F,,last season,11.2,0.1,0,0,0,0,0,,,0,0,0,0,Not enough g
 Max Sasson,NYR,C,Depth F,,last games,10.8,0.0,29,5,3,8,32,12.1,0.1,10,0,1,13,Neutral,1 pts vs 2.9 expected in last 10; TOI -1.4 min/gm; PP -0.2 min/gm; shots/gm x1.35; shots per TOI x1.52; goals vs shooting% -3.0,66,11.7,8484136
 Jaroslav Chmelar,NYR,R,Depth F,,last games,9.8,0.1,19,2,1,3,18,9.0,0.1,10,2,3,13,Not enough baseline,,28,9.2,8482877
 Taylor Raddysh,NYR,R,Depth F,,last games,9.3,0.5,10,0,2,2,4,9.3,0.5,10,0,2,4,Neutral,2 pts vs 2.2 expected in last 10; TOI -2.6 min/gm; PP +0.1 min/gm; shots/gm x0.51; shots per TOI x0.66; goals vs shooting% -0.7,68,11.8,8479390
+Anton Blidh,NYR,L,Depth F,,last season,7.7,0.0,0,0,0,0,0,,,0,0,0,0,Not enough games,,4,7.7,8477320
 Glenn Gawdin,NYR,C,Depth F,,last games,7.5,0.0,7,2,0,2,10,7.5,0.0,7,2,2,10,Not enough games,,0,0.0,8478446
 Matt Rempe,NYR,C,Depth F,,last games,7.2,0.0,10,0,0,0,6,7.2,0.0,10,0,0,6,Not enough baseline,,26,8.6,8482460
 Braden Schneider,NYR,D,Depth D,,last games,18.2,0.1,27,0,2,2,39,18.1,0.1,10,0,0,13,Neutral,0 pts vs 1.7 expected in last 10; TOI -1.4 min/gm; PP -0.2 min/gm; shots/gm x0.97; shots per TOI x1.05; goals vs shooting% -0.2,82,20.4,8482073
@@ -615,8 +617,8 @@ Max Crozier,TBL,D,Depth D,,last games,18.1,0.1,16,0,4,4,25,17.7,0.1,10,0,1,14,Ne
 Erik Cernak,TBL,D,Depth D,,last games,18.0,0.0,20,0,9,9,23,18.4,0.1,10,0,8,9,Hot – mixed,8 pts vs 1.7 expected in last 10; TOI +0.1 min/gm; PP -0.0 min/gm; shots/gm x0.92; shots per TOI x0.92; goals vs shooting% -0.4,61,17.6,8478416
 Victor Hedman,TBL,D,Depth D,,last games,17.0,1.1,23,4,2,6,22,15.4,0.6,10,1,1,6,Cold – shots down,1 pts vs 4.6 expected in last 10; TOI +0.0 min/gm; PP -0.3 min/gm; shots/gm x0.43; shots per TOI x0.43; goals vs shooting% +0.5,33,18.9,8475167
 Emil Lilleberg,TBL,D,Depth D,,last games,14.9,0.0,12,0,0,0,4,14.1,0.0,10,0,0,3,Neutral,0 pts vs 2.0 expected in last 10; TOI -2.1 min/gm; PP -0.0 min/gm; shots/gm x0.35; shots per TOI x0.41; goals vs shooting% -0.3,50,17.3,8482929
-Nick Abruzzese,TBL,C,Depth (no NHL data),,no NHL data,0.0,0.0,1,0,0,0,1,9.8,2.3,1,0,0,1,Not enough games,,0,0.0,8481720
 Lucas Mercuri,TBL,C,Depth (no NHL data),,no NHL data,0.0,0.0,2,1,0,1,4,6.2,0.0,2,1,1,4,Not enough games,,0,0.0,8482518
+Nicholas Abruzzese,TBL,C,Depth (no NHL data),Yes,no NHL data,0.0,0.0,1,0,0,0,1,9.8,2.3,1,0,0,1,Not enough games,,0,0.0,8481720
 Auston Matthews,TOR,C,Top-line C,Yes,last games,21.1,3.0,29,14,22,36,89,20.8,3.3,10,3,9,31,Neutral,9 pts vs 11.6 expected in last 10; TOI +0.4 min/gm; PP -0.2 min/gm; shots/gm x0.90; shots per TOI x0.88; goals vs shooting% -1.6,60,20.8,8479318
 Darren Raddysh,TOR,D,Top-pair D,Yes,last games,23.4,2.9,29,2,19,21,75,23.8,3.3,10,2,11,31,Hot – mixed,11 pts vs 7.8 expected in last 10; TOI +0.1 min/gm; PP -0.8 min/gm; shots/gm x1.17; shots per TOI x1.16; goals vs shooting% -0.1,73,22.7,8478178
 Jake McCabe,TOR,D,Top-pair D,,last games,20.7,0.1,29,1,6,7,32,20.3,0.1,10,1,4,13,Neutral,4 pts vs 2.4 expected in last 10; TOI -0.7 min/gm; PP -0.1 min/gm; shots/gm x1.33; shots per TOI x1.38; goals vs shooting% +0.5,80,22.4,8476931
@@ -655,7 +657,7 @@ Dmitri Simashev,UTA,D,Top-4 D,,last games,21.6,0.2,30,6,4,10,35,17.7,0.1,10,2,4,
 Andrew Peeke,UTA,D,Top-4 D,,last games,21.0,0.0,30,4,8,12,27,18.9,0.0,10,2,4,9,Neutral,4 pts vs 3.1 expected in last 10; TOI +2.3 min/gm; PP -0.0 min/gm; shots/gm x0.91; shots per TOI x0.81; goals vs shooting% +1.3,77,19.4,8479369
 Nick Schmaltz,UTA,C,Depth F,Yes,last games,16.0,3.2,19,9,11,20,48,17.1,3.6,10,3,9,19,Neutral,9 pts vs 7.8 expected in last 10; TOI -3.5 min/gm; PP -0.0 min/gm; shots/gm x0.73; shots per TOI x0.89; goals vs shooting% -0.2,82,19.7,8477951
 Barrett Hayton,UTA,C,Depth F,,last games,15.1,1.5,30,4,10,14,62,14.8,1.1,10,2,4,25,Neutral,4 pts vs 4.4 expected in last 10; TOI +0.2 min/gm; PP -0.1 min/gm; shots/gm x1.38; shots per TOI x1.36; goals vs shooting% +0.3,67,15.1,8480849
-Anders Lee,UTA,L,Depth F,,last games,14.9,1.0,30,6,10,16,63,14.3,1.0,10,3,8,29,Hot – mixed,8 pts vs 4.6 expected in last 10; TOI -0.1 min/gm; PP -0.4 min/gm; shots/gm x1.37; shots per TOI x1.37; goals vs shooting% +0.3,82,15.6,8475314
+Anders Lee,UTA,L,Depth F,,last games,14.9,1.0,30,6,10,16,64,14.3,1.0,10,3,8,30,Hot – mixed,8 pts vs 4.6 expected in last 10; TOI -0.1 min/gm; PP -0.4 min/gm; shots/gm x1.42; shots per TOI x1.42; goals vs shooting% +0.2,82,15.6,8475314
 Kevin Stenlund,UTA,C,Depth F,,last games,14.0,0.0,30,2,7,9,30,13.6,0.0,10,1,4,13,Neutral,4 pts vs 2.4 expected in last 10; TOI +0.1 min/gm; PP -0.2 min/gm; shots/gm x1.56; shots per TOI x1.55; goals vs shooting% +0.2,80,14.5,8478831
 Yegor Borikov,UTA,R,Depth F,,last games,13.5,0.8,3,1,0,1,7,13.5,0.8,3,1,1,7,Not enough games,,0,0.0,8485594
 Jack McBain,UTA,C,Depth F,,last games,13.4,0.0,30,4,6,10,28,13.0,0.0,10,2,4,6,Neutral,4 pts vs 3.2 expected in last 10; TOI +0.1 min/gm; PP -0.2 min/gm; shots/gm x0.47; shots per TOI x0.47; goals vs shooting% +1.5,75,13.8,8480855
@@ -709,13 +711,14 @@ Trevor Connelly,VGK,L,Depth F,,last games,14.9,0.9,29,10,11,21,66,14.5,2.0,10,3,
 Ivan Barbashev,VGK,L,Depth F,,last games,14.5,0.2,29,5,14,19,35,15.3,0.7,10,3,6,11,Neutral,6 pts vs 6.5 expected in last 10; TOI -1.6 min/gm; PP -0.7 min/gm; shots/gm x0.74; shots per TOI x0.82; goals vs shooting% +1.4,82,16.2,8477964
 Brett Howden,VGK,C,Depth F,,last games,14.4,0.0,29,8,4,12,46,15.1,0.1,10,3,4,20,Neutral,4 pts vs 3.8 expected in last 10; TOI -0.8 min/gm; PP -0.4 min/gm; shots/gm x1.60; shots per TOI x1.69; goals vs shooting% -0.7,58,14.9,8479353
 Braeden Bowman,VGK,R,Depth F,,last games,11.6,1.1,29,5,4,9,29,12.6,1.3,10,1,2,7,Neutral,2 pts vs 3.6 expected in last 10; TOI -2.0 min/gm; PP -0.2 min/gm; shots/gm x0.55; shots per TOI x0.64; goals vs shooting% +0.0,54,14.1,8483890
+Alexander Holtz,VGK,R,Depth F,,last season,11.5,0.4,2,0,1,1,6,11.8,0.0,2,0,1,6,Not enough games,,28,11.5,8482125
 Nic Dowd,VGK,C,Depth F,,last games,10.0,0.0,29,1,3,4,12,11.1,0.0,10,1,1,7,Neutral,1 pts vs 1.7 expected in last 10; TOI -3.4 min/gm; PP -0.0 min/gm; shots/gm x1.11; shots per TOI x1.49; goals vs shooting% +0.6,75,14.5,8475343
 Raphael Lavoie,VGK,C,Depth F,,last games,9.7,0.0,15,1,2,3,13,10.0,0.0,10,1,1,9,Not enough baseline,,1,8.6,8481534
 Marc Gatcomb,VGK,C,Depth F,,last games,9.4,0.0,27,1,2,3,34,10.3,0.0,10,0,1,9,Neutral,1 pts vs 1.2 expected in last 10; TOI -0.9 min/gm; PP -0.0 min/gm; shots/gm x0.70; shots per TOI x0.78; goals vs shooting% -0.4,49,10.1,8483553
 Jeremy Lauzon,VGK,D,Depth D,,last games,17.7,0.0,29,1,2,3,32,17.5,0.0,10,1,2,8,Neutral,2 pts vs 1.3 expected in last 10; TOI +0.4 min/gm; PP -0.0 min/gm; shots/gm x0.69; shots per TOI x0.67; goals vs shooting% +0.9,68,17.2,8478468
 Parker Wotherspoon,VGK,D,Depth D,,last games,17.6,0.0,16,0,1,1,13,17.8,0.1,10,0,1,8,Neutral,1 pts vs 3.0 expected in last 10; TOI -2.4 min/gm; PP -0.0 min/gm; shots/gm x0.92; shots per TOI x1.04; goals vs shooting% -0.3,80,20.2,8478450
 Dylan Coghlan,VGK,D,Depth D,,last games,13.9,0.1,21,0,3,3,34,14.1,0.0,10,0,2,17,Not enough baseline,,3,15.1,8479639
-Mark Scheifele,WPG,C,Top-line C,Yes,last games,22.6,2.5,30,9,26,35,65,21.7,3.3,10,3,13,22,Neutral,13 pts vs 12.6 expected in last 10; TOI +1.3 min/gm; PP -1.0 min/gm; shots/gm x1.03; shots per TOI x0.97; goals vs shooting% -0.9,82,21.5,8476460
+Mark Scheifele,WPG,C,Top-line C,Yes,last games,22.6,2.5,30,9,26,35,66,21.7,3.3,10,3,13,23,Neutral,13 pts vs 12.6 expected in last 10; TOI +1.3 min/gm; PP -1.0 min/gm; shots/gm x1.07; shots per TOI x1.01; goals vs shooting% -1.1,82,21.5,8476460
 Josh Morrissey,WPG,D,Top-pair D,Yes,last games,25.2,2.6,15,2,9,11,37,23.8,2.7,10,2,8,21,Neutral,8 pts vs 7.3 expected in last 10; TOI +0.8 min/gm; PP -0.5 min/gm; shots/gm x1.06; shots per TOI x1.02; goals vs shooting% +0.2,77,24.7,8477504
 Neal Pionk,WPG,D,Top-pair D,,last games,22.8,1.1,30,5,11,16,58,23.8,2.4,10,1,4,9,Neutral,4 pts vs 4.2 expected in last 10; TOI -0.7 min/gm; PP -1.3 min/gm; shots/gm x0.41; shots per TOI x0.42; goals vs shooting% +0.4,51,22.7,8480145
 Kyle Connor,WPG,L,Top-6 F,Yes,last games,22.5,2.4,30,22,16,38,123,21.8,3.3,10,6,14,38,Neutral,14 pts vs 12.1 expected in last 10; TOI +1.1 min/gm; PP -1.0 min/gm; shots/gm x1.02; shots per TOI x0.97; goals vs shooting% -0.2,82,21.5,8478398
@@ -732,7 +735,7 @@ Vladislav Namestnikov,WPG,C,Depth F,,last games,12.1,1.1,6,0,1,1,7,12.1,1.1,6,0,
 Isak Rosen,WPG,R,Depth F,,last games,10.9,1.0,19,1,1,2,18,11.9,1.0,10,1,1,7,Neutral,1 pts vs 2.1 expected in last 10; TOI -0.9 min/gm; PP -0.4 min/gm; shots/gm x0.69; shots per TOI x0.75; goals vs shooting% +0.2,37,11.5,8482765
 Nino Niederreiter,WPG,R,Depth F,,last games,10.8,1.0,12,0,0,0,16,11.0,1.0,10,0,0,16,Neutral,0 pts vs 2.4 expected in last 10; TOI -2.9 min/gm; PP -0.6 min/gm; shots/gm x1.20; shots per TOI x1.53; goals vs shooting% -1.5,61,13.8,8475799
 Brayden Yager,WPG,C,Depth F,,last games,10.0,0.8,15,1,2,3,17,10.8,1.1,10,0,1,9,Not enough baseline,,3,11.0,8484242
-Cole Koepke,WPG,L,Depth F,,last games,8.7,0.0,24,3,1,4,24,9.2,0.0,10,1,1,11,Neutral,1 pts vs 2.1 expected in last 10; TOI -1.5 min/gm; PP -0.0 min/gm; shots/gm x0.92; shots per TOI x1.08; goals vs shooting% -0.2,66,10.5,8481043
+Cole Koepke,WPG,L,Depth F,,last games,8.7,0.0,24,3,1,4,25,9.2,0.0,10,1,1,12,Neutral,1 pts vs 2.1 expected in last 10; TOI -1.5 min/gm; PP -0.0 min/gm; shots/gm x1.00; shots per TOI x1.17; goals vs shooting% -0.3,66,10.5,8481043
 Danil Zhilkin,WPG,C,Depth F,,last games,7.5,0.0,4,0,0,0,2,7.5,0.0,4,0,0,2,Not enough games,,6,7.6,8483526
 Elias Salomonsson,WPG,D,Depth D,,last games,18.8,0.8,13,0,2,2,21,18.7,1.1,10,0,2,16,Neutral,2 pts vs 1.5 expected in last 10; TOI +0.8 min/gm; PP +0.3 min/gm; shots/gm x1.33; shots per TOI x1.27; goals vs shooting% -0.4,32,18.0,8483510
 Dylan DeMelo,WPG,D,Depth D,,last games,17.2,0.1,20,1,7,8,17,19.4,0.1,10,0,5,10,Hot – mixed,5 pts vs 1.9 expected in last 10; TOI -4.3 min/gm; PP -0.0 min/gm; shots/gm x1.13; shots per TOI x1.42; goals vs shooting% -0.5,82,21.5,8476331
