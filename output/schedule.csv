@@ -1,8 +1,4 @@
 Date,Start (ET),Start (PT),Away,Home,Away rest days,Away back-to-back,Away 3-in-4,Home rest days,Home back-to-back,Home 3-in-4,Away GP,Home GP,Away last starting goalie,Home last starting goalie
-2026-12-04,7:00 PM,4:00 PM,SJS,NYI,0,Yes,Yes,0,Yes,Yes,31,28,Alex Nedeljkovic,Ilya Sorokin
-2026-12-04,8:00 PM,5:00 PM,CHI,STL,0,Yes,No,1,No,No,29,28,Spencer Knight,Joel Hofer
-2026-12-04,9:00 PM,6:00 PM,BUF,VAN,0,Yes,Yes,2,No,No,28,30,Ukko-Pekka Luukkonen,Kevin Lankinen
-2026-12-04,10:00 PM,7:00 PM,SEA,ANA,0,Yes,Yes,2,No,No,26,29,Nikke Kokko,Laurent Brossoit
 2026-12-05,1:00 PM,10:00 AM,DET,BOS,1,No,No,3,No,No,28,27,Daniil Tarasov,Jeremy Swayman
 2026-12-05,1:00 PM,10:00 AM,FLA,MTL,1,No,No,2,No,No,29,29,Jacob Markstrom,Jacob Fowler
 2026-12-05,2:00 PM,11:00 AM,CBJ,NSH,1,No,No,1,No,No,26,28,Jet Greaves,Juuse Saros
@@ -13,11 +9,15 @@ Date,Start (ET),Start (PT),Away,Home,Away rest days,Away back-to-back,Away 3-in-
 2026-12-05,7:00 PM,4:00 PM,TBL,OTT,2,No,No,1,No,No,27,30,Andrei Vasilevskiy,Linus Ullmark
 2026-12-05,7:00 PM,4:00 PM,WPG,VGK,2,No,No,1,No,No,30,30,Stuart Skinner,Adin Hill
 2026-12-05,8:00 PM,5:00 PM,PHI,MIN,1,No,No,1,No,No,31,31,Joseph Woll,Jesper Wallstedt
-2026-12-05,10:00 PM,7:00 PM,DAL,VAN,1,No,No,0,Yes,No,28,30,Casey DeSmith,Kevin Lankinen
+2026-12-05,10:00 PM,7:00 PM,DAL,VAN,1,No,No,0,Yes,No,28,31,Casey DeSmith,Leevi Merilainen
 2026-12-05,10:00 PM,7:00 PM,UTA,LAK,1,No,Yes,1,No,No,31,26,Sebastian Cossa,Darcy Kuemper
-2026-12-06,3:00 PM,12:00 PM,SJS,PIT,1,No,Yes,0,Yes,No,31,28,Alex Nedeljkovic,Arturs Silovs
-2026-12-06,5:00 PM,2:00 PM,NSH,STL,0,Yes,Yes,1,No,No,28,28,Juuse Saros,Joel Hofer
-2026-12-06,7:00 PM,4:00 PM,EDM,CHI,2,No,No,1,No,Yes,31,29,Devon Levi,Spencer Knight
+2026-12-06,3:00 PM,12:00 PM,SJS,PIT,1,No,Yes,0,Yes,No,32,28,Yaroslav Askarov,Arturs Silovs
+2026-12-06,5:00 PM,2:00 PM,NSH,STL,0,Yes,Yes,1,No,No,28,29,Juuse Saros,Joel Hofer
+2026-12-06,7:00 PM,4:00 PM,EDM,CHI,2,No,No,1,No,Yes,31,30,Devon Levi,Drew Commesso
 2026-12-06,7:00 PM,4:00 PM,OTT,MTL,0,Yes,Yes,0,Yes,No,30,29,Linus Ullmark,Jacob Fowler
-2026-12-06,8:00 PM,5:00 PM,WPG,ANA,0,Yes,No,1,No,No,30,29,Stuart Skinner,Laurent Brossoit
-2026-12-06,8:00 PM,5:00 PM,BUF,SEA,1,No,Yes,1,No,Yes,28,26,Ukko-Pekka Luukkonen,Nikke Kokko
+2026-12-06,8:00 PM,5:00 PM,WPG,ANA,0,Yes,No,1,No,No,30,30,Stuart Skinner,Lukas Dostal
+2026-12-06,8:00 PM,5:00 PM,BUF,SEA,1,No,Yes,1,No,Yes,29,27,Colten Ellis,Joey Daccord
+2026-12-07,1:00 PM,10:00 AM,COL,NYI,1,No,No,2,No,No,28,29,Scott Wedgewood,Semyon Varlamov
+2026-12-07,7:00 PM,4:00 PM,CBJ,TBL,1,No,No,1,No,No,26,27,Jet Greaves,Andrei Vasilevskiy
+2026-12-07,7:00 PM,4:00 PM,NJD,NYR,1,No,No,1,No,No,29,28,Connor Hellebuyck,Dylan Garand
+2026-12-07,9:00 PM,6:00 PM,WSH,VAN,1,No,No,1,No,Yes,26,31,Logan Thompson,Leevi Merilainen

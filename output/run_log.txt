@@ -1,5 +1,5 @@
-wrote /home/runner/work/nhl-data/nhl-data/output/index.html (452,423 bytes); data through 2026-12-03, built 2026-12-04 16:59 PT
-build 2026-12-04 16:59 PT, season 20262027, prior 20252026
-teams 32, sched games 1344, roster rows 804, skater-game rows 16523, goalie-game rows 967, prior skaters 940, MoneyPuck current yes
-{"data_through": "2026-12-03", "built_pt": "2026-12-04 16:59", "season": "20262027", "games_played": 459, "next_game_date": "2026-12-04", "moneypuck_current_season": true}
-rows: schedule 22, goalies 82, teams 32, skaters 763
+wrote /home/runner/work/nhl-data/nhl-data/output/index.html (454,275 bytes); data through 2026-12-04, built 2026-12-05 09:15 PT
+build 2026-12-05 09:15 PT, season 20262027, prior 20252026
+teams 32, sched games 1344, roster rows 808, skater-game rows 16667, goalie-game rows 975, prior skaters 940, MoneyPuck current yes
+{"data_through": "2026-12-04", "built_pt": "2026-12-05 09:15", "season": "20262027", "games_played": 463, "next_game_date": "2026-12-05", "moneypuck_current_season": true}
+rows: schedule 22, goalies 83, teams 32, skaters 766
