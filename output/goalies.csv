@@ -1,85 +1,85 @@
 Goalie,Team,Tier,Rank,GSAx/60 (blended),Starts this season,GSAx this season,GP last season,GSAx last season,Last-season weight,Team start share,Last start,playerId
-Laurent Brossoit,ANA,Average (small sample),,-0.103,8,-1.4,1,-2.4,0.2,27.0,2026-12-01,8476316
-Lukas Dostal,ANA,Replacement-level,68.0,-0.419,15,-10.1,56,-2.9,0.0,50.0,2026-12-04,8480843
-Ville Husso,ANA,Replacement-level,53.0,-0.183,7,-3.3,20,-3.1,0.3,23.0,2026-11-21,8478024
+Laurent Brossoit,ANA,Average (small sample),,-0.103,8,-1.4,1,-2.4,0.2,26.0,2026-12-01,8476316
+Lukas Dostal,ANA,Replacement-level,68.0,-0.39,16,-9.8,56,-2.9,0.0,52.0,2026-12-06,8480843
+Ville Husso,ANA,Replacement-level,54.0,-0.183,7,-3.3,20,-3.1,0.3,23.0,2026-11-21,8478024
 Jeremy Swayman,BOS,Above-average,13.0,0.196,21,6.0,55,28.8,0.0,75.0,2026-12-05,8480280
 Michael DiPietro,BOS,Average (small sample),,0.284,7,5.0,1,0.1,0.3,25.0,2026-11-29,8480022
-Ukko-Pekka Luukkonen,BUF,Above-average,24.0,0.084,16,2.2,35,10.5,0.0,55.0,2026-12-03,8480045
-Alex Lyon,BUF,Above-average,16.0,0.176,4,-1.5,36,12.6,0.6,14.0,2026-11-21,8479312
-Colten Ellis,BUF,Average,30.0,0.041,9,0.6,16,1.9,0.1,31.0,2026-12-04,8481551
+Alex Lyon,BUF,Above-average,16.0,0.176,4,-1.5,36,12.6,0.6,13.0,2026-11-21,8479312
+Ukko-Pekka Luukkonen,BUF,Average,35.0,0.005,17,0.1,35,10.5,0.0,57.0,2026-12-06,8480045
+Colten Ellis,BUF,Average,28.0,0.041,9,0.6,16,1.9,0.1,30.0,2026-12-04,8481551
 Pyotr Kochetkov,CAR,Above-average,11.0,0.33,17,8.9,9,-0.0,0.0,59.0,2026-12-03,8481611
 Brandon Bussi,CAR,Above-average,22.0,0.094,12,2.1,39,2.8,0.0,41.0,2026-12-05,8483548
 Cam Talbot,CBJ,Above-average,9.0,0.383,15,9.7,34,-13.1,0.0,56.0,2026-12-05,8475660
-Jet Greaves,CBJ,Average,39.0,-0.018,12,-0.4,55,16.5,0.0,44.0,2026-12-03,8482982
+Jet Greaves,CBJ,Average,38.0,-0.018,12,-0.4,55,16.5,0.0,44.0,2026-12-03,8482982
 Devin Cooley,CGY,Above-average,17.0,0.153,14,3.4,31,17.3,0.0,45.0,2026-12-05,8482445
 Arsenii Sergeev,CGY,Average (small sample),,0.126,1,-0.9,1,2.6,0.9,3.0,2026-10-31,8482949
-Dustin Wolf,CGY,Replacement-level,60.0,-0.252,16,-6.9,57,-1.8,0.0,52.0,2026-12-03,8481692
-Spencer Knight,CHI,Average,37.0,-0.002,23,-0.1,54,10.9,0.0,77.0,2026-12-03,8481519
+Dustin Wolf,CGY,Replacement-level,61.0,-0.252,16,-6.9,57,-1.8,0.0,52.0,2026-12-03,8481692
+Spencer Knight,CHI,Average,33.0,0.014,24,0.5,54,10.9,0.0,77.0,2026-12-06,8481519
 Drew Commesso,CHI,Average (small sample),,0.332,3,4.1,3,1.6,0.7,10.0,2026-12-04,8482123
 Arvid Soderblom,CHI,Replacement-level,63.0,-0.292,4,-6.1,26,-4.0,0.6,13.0,2026-11-05,8482821
-Mackenzie Blackwood,COL,Average,25.0,0.076,19,2.2,38,8.3,0.0,66.0,2026-12-01,8478406
-Scott Wedgewood,COL,Replacement-level,49.0,-0.145,10,-2.8,45,23.1,0.0,34.0,2026-12-05,8475809
+Mackenzie Blackwood,COL,Above-average,24.0,0.076,19,2.2,38,8.3,0.0,66.0,2026-12-01,8478406
+Scott Wedgewood,COL,Replacement-level,51.0,-0.145,10,-2.8,45,23.1,0.0,34.0,2026-12-05,8475809
 Ilya Nabokov,COL,Replacement-level (no NHL data),,0.0,0,0.0,0,0.0,1.0,0.0,,8484996
 Jake Oettinger,DAL,Elite,4.0,0.424,22,13.7,54,5.7,0.0,76.0,2026-12-05,8479979
 Casey DeSmith,DAL,Average,41.0,-0.045,7,-4.3,30,10.5,0.3,24.0,2026-12-03,8479193
 Daniil Tarasov,DET,Elite,1.0,0.481,11,10.6,33,-1.8,0.0,38.0,2026-12-03,8480193
 Michal Postava,DET,Average (small sample),,-0.025,1,-0.3,0,0.0,0.9,3.0,2026-10-26,8485545
 John Gibson,DET,Replacement-level,64.0,-0.295,17,-7.5,57,11.7,0.0,59.0,2026-12-05,8476434
-Samuel Montembeault,DET,Replacement-level,50.0,-0.146,0,0.0,25,-4.9,1.0,0.0,,8478470
-Devon Levi,EDM,Average,29.0,0.042,17,1.1,0,0.0,0.0,55.0,2026-12-03,8482221
-Tristan Jarry,EDM,Average,32.0,0.035,12,0.8,33,-4.1,0.0,39.0,2026-11-27,8477465
+Samuel Montembeault,DET,Replacement-level,52.0,-0.146,0,0.0,25,-4.9,1.0,0.0,,8478470
+Devon Levi,EDM,Average,27.0,0.06,18,1.7,0,0.0,0.0,56.0,2026-12-06,8482221
+Tristan Jarry,EDM,Average,30.0,0.035,12,0.8,33,-4.1,0.0,38.0,2026-11-27,8477465
 Frederik Andersen,EDM,Average,45.0,-0.074,0,0.0,35,-3.3,1.0,0.0,,8475883
 Matt Tomkins,EDM,Average (small sample),,0.001,2,0.0,0,0.0,0.8,6.0,2026-11-05,8477035
 Jacob Markstrom,FLA,Above-average,14.0,0.183,17,4.8,44,-11.9,0.0,57.0,2026-12-03,8474593
 Akira Schmid,FLA,Above-average,20.0,0.106,12,2.4,34,-1.0,0.0,40.0,2026-12-05,8481033
 Cooper Black,FLA,Average (small sample),,-0.092,1,-1.0,0,0.0,0.9,3.0,2026-10-22,8484900
 Anton Forsberg,LAK,Average,42.0,-0.058,10,-1.2,36,9.4,0.0,37.0,2026-12-05,8476341
-Darcy Kuemper,LAK,Replacement-level,57.0,-0.215,17,-5.7,50,-5.8,0.0,63.0,2026-12-03,8475311
+Darcy Kuemper,LAK,Replacement-level,58.0,-0.215,17,-5.7,50,-5.8,0.0,63.0,2026-12-03,8475311
 Jesper Wallstedt,MIN,Above-average,8.0,0.391,26,14.2,35,6.2,0.0,81.0,2026-12-03,8482661
-Filip Gustavsson,MIN,Average,33.0,0.019,3,-0.1,50,1.4,0.7,9.0,2026-12-05,8479406
-Calvin Pickard,MIN,Replacement-level,56.0,-0.204,3,-2.2,16,-3.5,0.7,9.0,2026-11-07,8475717
-Jacob Fowler,MTL,Elite,2.0,0.446,19,13.0,17,7.1,0.0,63.0,2026-12-05,8484170
-Jakub Dobes,MTL,Replacement-level,66.0,-0.337,11,-7.0,43,17.3,0.0,37.0,2026-11-28,8482487
+Filip Gustavsson,MIN,Average,32.0,0.019,3,-0.1,50,1.4,0.7,9.0,2026-12-05,8479406
+Calvin Pickard,MIN,Replacement-level,57.0,-0.204,3,-2.2,16,-3.5,0.7,9.0,2026-11-07,8475717
+Jacob Fowler,MTL,Elite,2.0,0.446,19,13.0,17,7.1,0.0,61.0,2026-12-05,8484170
+Jakub Dobes,MTL,Replacement-level,65.0,-0.298,12,-6.5,43,17.3,0.0,39.0,2026-12-06,8482487
 Connor Hellebuyck,NJD,Above-average,15.0,0.179,14,4.2,57,5.5,0.0,47.0,2026-12-03,8476945
 Jake Allen,NJD,Replacement-level,69.0,-0.449,12,-10.3,37,6.3,0.0,40.0,2026-12-05,8474596
-Juuse Saros,NSH,Above-average,12.0,0.3,21,9.5,59,-9.3,0.0,72.0,2026-12-05,8477424
-Justus Annunen,NSH,Average,26.0,0.075,7,-0.7,28,8.3,0.3,24.0,2026-11-28,8481020
+Juuse Saros,NSH,Above-average,12.0,0.3,21,9.5,59,-9.3,0.0,70.0,2026-12-05,8477424
+Justus Annunen,NSH,Average,40.0,-0.031,8,-2.4,28,8.3,0.2,27.0,2026-12-06,8481020
 Matt Murray,NSH,Average (small sample),,0.075,1,0.8,0,0.0,0.9,3.0,2026-10-10,8483575
 Ilya Sorokin,NYI,Above-average,6.0,0.402,20,12.0,55,25.3,0.0,69.0,2026-12-03,8478009
 Semyon Varlamov,NYI,Above-average,10.0,0.354,9,6.9,0,0.0,0.1,31.0,2026-12-04,8473575
 Dylan Garand,NYR,Above-average,23.0,0.093,16,2.5,3,3.9,0.0,55.0,2026-12-03,8482193
 Joonas Korpisalo,NYR,Above-average,21.0,0.099,7,2.8,31,-1.0,0.3,24.0,2026-12-05,8476914
 Igor Shesterkin,NYR,Above-average,7.0,0.393,5,5.0,51,21.2,0.5,17.0,2026-10-09,8478048
-James Reimer,NYR,Average,46.0,-0.114,1,-2.0,14,-0.7,0.9,3.0,2026-10-26,8473503
-Linus Ullmark,OTT,Elite,5.0,0.419,18,11.5,49,-12.8,0.0,58.0,2026-12-05,8476999
-Samuel Ersson,OTT,Replacement-level,62.0,-0.283,9,-4.9,33,-16.5,0.1,29.0,2026-11-28,8481035
-Jonas Johansson,OTT,Replacement-level,67.0,-0.369,4,-4.0,25,-10.4,0.6,13.0,2026-11-01,8477992
-Joseph Woll,PHI,Average,40.0,-0.022,17,-0.6,39,-6.6,0.0,53.0,2026-12-05,8479361
-Dan Vladar,PHI,Replacement-level,51.0,-0.157,15,-3.9,52,13.8,0.0,47.0,2026-11-30,8478435
+James Reimer,NYR,Average,47.0,-0.114,1,-2.0,14,-0.7,0.9,3.0,2026-10-26,8473503
+Linus Ullmark,OTT,Elite,5.0,0.419,18,11.5,49,-12.8,0.0,56.0,2026-12-05,8476999
+Samuel Ersson,OTT,Average,46.0,-0.099,10,-2.1,33,-16.5,0.0,31.0,2026-12-06,8481035
+Jonas Johansson,OTT,Replacement-level,67.0,-0.369,4,-4.0,25,-10.4,0.6,12.0,2026-11-01,8477992
+Joseph Woll,PHI,Average,39.0,-0.022,17,-0.6,39,-6.6,0.0,53.0,2026-12-05,8479361
+Dan Vladar,PHI,Replacement-level,53.0,-0.157,15,-3.9,52,13.8,0.0,47.0,2026-11-30,8478435
 Aleksei Kolosov,PHI,Replacement-level (small sample),,-0.336,0,0.0,4,-4.0,1.0,0.0,,8482783
-Arturs Silovs,PIT,Replacement-level,58.0,-0.221,18,-6.1,39,-11.9,0.0,62.0,2026-12-05,8481668
-Sergei Murashov,PIT,Replacement-level,52.0,-0.172,11,-3.6,5,-3.5,0.0,38.0,2026-11-30,8483703
-Joey Daccord,SEA,Average,48.0,-0.143,14,-3.3,47,-6.2,0.0,52.0,2026-12-04,8478916
-Philipp Grubauer,SEA,Average,36.0,0.009,12,0.2,32,5.7,0.0,44.0,2026-11-27,8475831
-Nikke Kokko,SEA,Average (small sample),,-0.111,1,-0.3,3,-1.3,0.9,4.0,2026-12-03,8483668
-Yaroslav Askarov,SJS,Average,35.0,0.011,20,0.3,47,-18.9,0.0,62.0,2026-12-04,8482137
-Alex Nedeljkovic,SJS,Replacement-level,54.0,-0.184,12,-4.0,40,-1.2,0.0,38.0,2026-12-03,8477968
-Joel Hofer,STL,Elite,3.0,0.444,21,13.8,46,11.7,0.0,72.0,2026-12-04,8480981
-Jordan Binnington,STL,Replacement-level,71.0,-0.572,8,-10.2,41,-22.4,0.2,28.0,2026-11-28,8476412
+Arturs Silovs,PIT,Replacement-level,59.0,-0.221,18,-6.1,39,-11.9,0.0,60.0,2026-12-05,8481668
+Sergei Murashov,PIT,Replacement-level,49.0,-0.121,12,-2.7,5,-3.5,0.0,40.0,2026-12-06,8483703
+Philipp Grubauer,SEA,Average,34.0,0.009,12,0.2,32,5.7,0.0,43.0,2026-11-27,8475831
+Nikke Kokko,SEA,Average (small sample),,-0.046,2,0.4,3,-1.3,0.8,7.0,2026-12-06,8483668
+Joey Daccord,SEA,Replacement-level,50.0,-0.143,14,-3.3,47,-6.2,0.0,50.0,2026-12-04,8478916
+Yaroslav Askarov,SJS,Average,31.0,0.021,21,0.7,47,-18.9,0.0,64.0,2026-12-06,8482137
+Alex Nedeljkovic,SJS,Replacement-level,55.0,-0.184,12,-4.0,40,-1.2,0.0,36.0,2026-12-03,8477968
+Joel Hofer,STL,Elite,3.0,0.444,21,13.8,46,11.7,0.0,70.0,2026-12-04,8480981
+Jordan Binnington,STL,Replacement-level,71.0,-0.546,9,-10.2,41,-22.4,0.1,30.0,2026-12-06,8476412
 Andrei Vasilevskiy,TBL,Above-average,19.0,0.113,21,3.5,58,24.7,0.0,75.0,2026-12-05,8476883
 Dennis Hildeby,TBL,Average,44.0,-0.073,7,-4.8,20,10.5,0.3,25.0,2026-11-27,8483710
-Sergei Bobrovsky,TOR,Average,47.0,-0.119,16,-3.1,52,-12.2,0.0,52.0,2026-12-03,8475683
-Anthony Stolarz,TOR,Average,28.0,0.061,15,1.5,26,-6.7,0.0,48.0,2026-12-05,8476932
-Karel Vejmelka,UTA,Replacement-level,61.0,-0.274,20,-8.3,64,6.9,0.0,62.0,2026-12-05,8478872
+Sergei Bobrovsky,TOR,Average,48.0,-0.119,16,-3.1,52,-12.2,0.0,52.0,2026-12-03,8475683
+Anthony Stolarz,TOR,Average,26.0,0.061,15,1.5,26,-6.7,0.0,48.0,2026-12-05,8476932
+Karel Vejmelka,UTA,Replacement-level,62.0,-0.274,20,-8.3,64,6.9,0.0,62.0,2026-12-05,8478872
 Sebastian Cossa,UTA,Replacement-level,70.0,-0.46,12,-10.0,0,0.0,0.0,38.0,2026-12-03,8482657
-Thatcher Demko,VAN,Average,27.0,0.069,0,0.0,20,2.0,1.0,0.0,,8477967
-Leevi Meriläinen,VAN,Replacement-level,59.0,-0.24,20,-7.4,20,-17.3,0.0,62.0,2026-12-04,8482447
+Thatcher Demko,VAN,Average,25.0,0.069,0,0.0,20,2.0,1.0,0.0,,8477967
+Leevi Meriläinen,VAN,Replacement-level,60.0,-0.24,20,-7.4,20,-17.3,0.0,62.0,2026-12-04,8482447
 Kevin Lankinen,VAN,Replacement-level,72.0,-0.72,10,-14.3,47,-19.3,0.0,31.0,2026-12-05,8480947
-Nikita Tolopilo,VAN,Replacement-level,55.0,-0.193,2,0.9,21,-7.5,0.8,6.0,2026-11-22,8484268
+Nikita Tolopilo,VAN,Replacement-level,56.0,-0.193,2,0.9,21,-7.5,0.8,6.0,2026-11-22,8484268
 Adin Hill,VGK,Above-average,18.0,0.135,14,3.3,27,-14.2,0.0,45.0,2026-12-03,8478499
-Carter Hart,VGK,Average,38.0,-0.014,17,-0.4,18,-4.2,0.0,55.0,2026-12-05,8479394
-Stuart Skinner,WPG,Average,34.0,0.013,21,0.4,50,8.3,0.0,68.0,2026-12-02,8479973
-Nico Daws,WPG,Average,31.0,0.039,10,0.8,3,0.4,0.0,32.0,2026-12-05,8482076
+Carter Hart,VGK,Average,37.0,-0.014,17,-0.4,18,-4.2,0.0,55.0,2026-12-05,8479394
+Stuart Skinner,WPG,Average,36.0,-0.008,22,-0.3,50,8.3,0.0,69.0,2026-12-06,8479973
+Nico Daws,WPG,Average,29.0,0.039,10,0.8,3,0.4,0.0,31.0,2026-12-05,8482076
 Logan Thompson,WSH,Average,43.0,-0.068,20,-1.9,58,29.3,0.0,74.0,2026-12-05,8480313
 Clay Stevenson,WSH,Average (small sample),,0.004,5,-1.5,4,3.2,0.5,19.0,2026-11-28,8483532
-Charlie Lindgren,WSH,Replacement-level,65.0,-0.329,6,-6.3,21,-5.3,0.4,22.0,2026-11-21,8479292
+Charlie Lindgren,WSH,Replacement-level,66.0,-0.329,6,-6.3,21,-5.3,0.4,22.0,2026-11-21,8479292
