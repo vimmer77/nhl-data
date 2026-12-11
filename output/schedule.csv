@@ -1,7 +1,4 @@
 Date,Start (ET),Start (PT),Away,Home,Away rest days,Away back-to-back,Away 3-in-4,Home rest days,Home back-to-back,Home 3-in-4,Away GP,Home GP,Away last starting goalie,Home last starting goalie
-2026-12-09,7:00 PM,4:00 PM,DET,NJD,3,No,No,1,No,No,29,31,John Gibson,Connor Hellebuyck
-2026-12-09,7:30 PM,4:30 PM,TOR,DAL,3,No,No,3,No,No,31,29,Anthony Stolarz,Jake Oettinger
-2026-12-09,9:30 PM,6:30 PM,SJS,LAK,0,Yes,Yes,3,No,No,34,27,Yaroslav Askarov,Anton Forsberg
 2026-12-10,7:00 PM,4:00 PM,ANA,MTL,1,No,No,1,No,No,32,32,Lukas Dostal,Jacob Fowler
 2026-12-10,7:00 PM,4:00 PM,BOS,TBL,1,No,No,2,No,No,29,29,Jeremy Swayman,Andrei Vasilevskiy
 2026-12-10,7:00 PM,4:00 PM,EDM,BUF,1,No,No,3,No,No,33,30,Devon Levi,Ukko-Pekka Luukkonen
@@ -15,5 +12,18 @@ Date,Start (ET),Start (PT),Away,Home,Away rest days,Away back-to-back,Away 3-in-
 2026-12-10,9:30 PM,6:30 PM,WSH,SEA,2,No,No,1,No,No,28,29,Logan Thompson,Nikke Kokko
 2026-12-11,7:00 PM,4:00 PM,NYI,CAR,0,Yes,No,2,No,No,30,30,Ilya Sorokin,Pyotr Kochetkov
 2026-12-11,7:00 PM,4:00 PM,CGY,PHI,0,Yes,Yes,2,No,No,32,33,Devin Cooley,Joseph Woll
-2026-12-11,7:00 PM,4:00 PM,NYR,DET,2,No,No,1,No,No,31,29,Dylan Garand,John Gibson
-2026-12-11,10:00 PM,7:00 PM,LAK,SJS,1,No,No,1,No,Yes,27,34,Anton Forsberg,Yaroslav Askarov
+2026-12-11,7:00 PM,4:00 PM,NYR,DET,2,No,No,1,No,No,31,30,Dylan Garand,Daniil Tarasov
+2026-12-11,10:00 PM,7:00 PM,LAK,SJS,1,No,No,1,No,Yes,28,35,Darcy Kuemper,Yaroslav Askarov
+2026-12-12,1:00 PM,10:00 AM,NJD,BOS,2,No,No,1,No,No,32,29,Connor Hellebuyck,Jeremy Swayman
+2026-12-12,1:00 PM,10:00 AM,MTL,CBJ,1,No,No,1,No,No,32,28,Jacob Fowler,Jet Greaves
+2026-12-12,3:30 PM,12:30 PM,WPG,MIN,1,No,No,1,No,No,33,33,Nico Daws,Jesper Wallstedt
+2026-12-12,3:30 PM,12:30 PM,PIT,TBL,1,No,No,1,No,No,31,29,Sergei Murashov,Andrei Vasilevskiy
+2026-12-12,7:00 PM,4:00 PM,ANA,BUF,1,No,No,1,No,No,32,30,Lukas Dostal,Ukko-Pekka Luukkonen
+2026-12-12,7:00 PM,4:00 PM,UTA,CHI,1,No,No,1,No,No,32,32,Karel Vejmelka,Spencer Knight
+2026-12-12,7:00 PM,4:00 PM,FLA,DET,1,No,No,0,Yes,Yes,31,30,Jacob Markstrom,Daniil Tarasov
+2026-12-12,7:00 PM,4:00 PM,EDM,OTT,1,No,No,1,No,No,33,33,Devon Levi,Linus Ullmark
+2026-12-12,7:00 PM,4:00 PM,VGK,TOR,1,No,No,2,No,No,32,32,Adin Hill,Sergei Bobrovsky
+2026-12-12,8:00 PM,5:00 PM,STL,DAL,1,No,No,2,No,No,31,30,Joel Hofer,Jake Oettinger
+2026-12-12,9:00 PM,6:00 PM,WSH,COL,1,No,No,3,No,No,28,31,Logan Thompson,Ilya Nabokov
+2026-12-12,10:00 PM,7:00 PM,VAN,LAK,1,No,No,0,Yes,Yes,33,28,Leevi Merilainen,Darcy Kuemper
+2026-12-12,10:00 PM,7:00 PM,NSH,SEA,1,No,No,1,No,No,31,29,Juuse Saros,Nikke Kokko
