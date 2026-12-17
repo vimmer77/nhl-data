@@ -1,5 +1,19 @@
-wrote /home/runner/work/nhl-data/nhl-data/output/index.html (457,664 bytes); data through 2026-12-15, built 2026-12-16 10:57 PT
-build 2026-12-16 10:57 PT, season 20262027, prior 20252026
-teams 32, sched games 1344, roster rows 803, skater-game rows 19655, goalie-game rows 1155, prior skaters 940, MoneyPuck current yes
-{"data_through": "2026-12-15", "built_pt": "2026-12-16 10:57", "season": "20262027", "games_played": 546, "next_game_date": "2026-12-16", "moneypuck_current_season": true}
-rows: schedule 20, goalies 84, teams 32, skaters 769
+build 2026-12-17 07:07 PT, season 20262027, prior 20252026
+Traceback (most recent call last):
+  File "/home/runner/work/nhl-data/nhl-data/scripts/build.py", line 609, in <module>
+    main()
+  File "/home/runner/work/nhl-data/nhl-data/scripts/build.py", line 579, in main
+    sk, gl = update_logs(sid, start_year, today.isoformat())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nhl-data/nhl-data/scripts/build.py", line 166, in update_logs
+    summ = windowed("skater/summary")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nhl-data/nhl-data/scripts/build.py", line 159, in windowed
+    got = stats_query(path, cay, True, sort=srt)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nhl-data/nhl-data/scripts/build.py", line 77, in stats_query
+    d = fetch(f"{STATS}/{path}?{urllib.parse.urlencode(q)}")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nhl-data/nhl-data/scripts/build.py", line 69, in fetch
+    raise RuntimeError(f"fetch failed: {url} -> {last!r}")
+RuntimeError: fetch failed: https://api.nhle.com/stats/rest/en/skater/summary?isAggregate=false&isGame=true&start=0&limit=-1&cayenneExp=seasonId%3D20262027+and+gameTypeId%3D2+and+gameDate%3E%3D%222026-12-12%22+and+gameDate%3C%3D%222026-12-16+23%3A59%3A59%22&sort=%5B%7B%22property%22%3A+%22gameDate%22%2C+%22direction%22%3A+%22ASC%22%7D%2C+%7B%22property%22%3A+%22playerId%22%2C+%22direction%22%3A+%22ASC%22%7D%5D -> <HTTPError 400: 'Bad Request'>
