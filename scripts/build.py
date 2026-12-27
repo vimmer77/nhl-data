@@ -3,8 +3,10 @@
 Daily NHL data build for the Bet365 moneyline model (and future player props).
 
 Runs on GitHub Actions (open internet). Pulls:
-  - NHL stats API (api.nhle.com/stats/rest): per-game skater and goalie logs, team PP/PK, prior-season aggregates
-  - NHL web API (api-web.nhle.com): schedules, rosters, standings
+  - NHL web API (api-web.nhle.com): schedules, rosters, standings, box scores (skater and goalie game logs),
+    right-rail (power-play goals and opportunities)
+  - NHL.com event summaries (www.nhl.com/scores/htmlreports): power-play ice time per player
+  (2026-12-27: these replaced api.nhle.com/stats/rest, which began refusing requests on 2026-12-17.)
   - MoneyPuck season summaries: team 5v5 xG/high-danger/PDO, goalie GSAx
 
 Writes (in output/):
@@ -15,6 +17,7 @@ Writes (in output/):
 Per-game logs are stored incrementally in data/<seasonId>/ so each run only fetches recent days.
 """
 import datetime as dt
+import html.parser
 import io
 import os
 import json
@@ -35,7 +38,7 @@ DATA = ROOT / os.environ.get("DATA_DIR", "data")
 OUT = ROOT / os.environ.get("OUT_DIR", "output")
 PT = ZoneInfo("America/Los_Angeles")
 UA = {"User-Agent": "Mozilla/5.0 (personal NHL research; github.com/vimmer77/nhl-data)"}
-STATS = "https://api.nhle.com/stats/rest/en"
+REPORTS = "https://www.nhl.com/scores/htmlreports"
 WEB = "https://api-web.nhle.com/v1"
 MP = "https://moneypuck.com/moneypuck/playerData/seasonSummary"
 
@@ -48,7 +51,12 @@ TREND_MIN_GP = 8                  # skater games this season before a hot/cold l
 TREND_WINDOW = 10
 TREND_POINT_GAP = 3               # points above/below expectation over the window
 TREND_RATIO = 1.4                 # and at least this ratio (hot) / its inverse (cold)
+REFRESH_DAYS = 3                  # re-read this many recent days, to pick up official stat corrections
 SHOTS_UP_RATIO = 1.10             # "usage-backed" also needs shots per game up at least 10%
+
+
+WARNINGS = []   # shown in meta.json; the build still finishes
+ERRORS = []     # same, and the job is also marked failed
 
 
 # ---------------------------------------------------------------- fetching
@@ -69,29 +77,19 @@ def fetch(url, kind="json", retries=4, allow_404=False):
     raise RuntimeError(f"fetch failed: {url} -> {last!r}")
 
 
-def stats_query(path, cayenne, is_game, is_agg=False, sort=None):
-    q = {"isAggregate": str(is_agg).lower(), "isGame": str(is_game).lower(),
-         "start": 0, "limit": -1, "cayenneExp": cayenne}
-    if sort:
-        q["sort"] = json.dumps(sort)
-    d = fetch(f"{STATS}/{path}?{urllib.parse.urlencode(q)}")
-    rows, total = d.get("data", []), d.get("total", 0)
-    if total and len(rows) < total:  # limit=-1 capped: page through
-        rows, start = [], 0
-        while start < total:
-            q.update(start=start, limit=100)
-            rows += fetch(f"{STATS}/{path}?{urllib.parse.urlencode(q)}").get("data", [])
-            start += 100
-    return rows
-
-
 def moneypuck(year, kind, cache_ok):
     """Season summary CSV. Prior seasons are cached; the current one is refreshed daily."""
     f = DATA / "moneypuck" / f"{year}_{kind}.csv"
     f.parent.mkdir(parents=True, exist_ok=True)
     if cache_ok and f.exists():
         return pd.read_csv(f)
-    txt = fetch(f"{MP}/{year}/regular/{kind}.csv", kind="text", allow_404=True)
+    try:
+        txt = fetch(f"{MP}/{year}/regular/{kind}.csv", kind="text", allow_404=True)
+    except RuntimeError as e:
+        if not f.exists():
+            raise
+        ERRORS.append(f"MoneyPuck {kind} not refreshed, using the last saved copy ({e})"[:300])
+        return pd.read_csv(f)
     if txt is None:
         return None
     f.write_text(txt)
@@ -104,9 +102,11 @@ def season_ids(today):
     return start, f"{start}{start + 1}", f"{start - 1}{start}"
 
 
-def team_list():
+def standings():
+    """Current teams with their records."""
     s = fetch(f"{WEB}/standings/now")
-    return sorted({t["teamAbbrev"]["default"] for t in s["standings"]})
+    return pd.DataFrame([{"team": t["teamAbbrev"]["default"], "w": t.get("wins"), "l": t.get("losses"),
+                          "otl": t.get("otLosses")} for t in s["standings"]]).sort_values("team", ignore_index=True)
 
 
 def club_schedules(teams, sid):
@@ -139,71 +139,236 @@ def rosters(teams):
 
 
 # ---------------------------------------------------------------- game logs (incremental)
-def update_logs(sid, start_year, today):
-    folder = DATA / sid
-    folder.mkdir(parents=True, exist_ok=True)
-    fs, fg = folder / "skater_games.csv", folder / "goalie_games.csv"
-    sk = pd.read_csv(fs) if fs.exists() else pd.DataFrame()
-    gl = pd.read_csv(fg) if fg.exists() else pd.DataFrame()
-    since = f"{start_year}-09-01"
-    if len(sk):
-        since = (pd.to_datetime(sk["gameDate"]).max() - pd.Timedelta(days=3)).strftime("%Y-%m-%d")
-    until = (dt.date.fromisoformat(today) - dt.timedelta(days=1)).isoformat()  # completed games only
-    srt = [{"property": "gameDate", "direction": "ASC"}, {"property": "playerId", "direction": "ASC"}]
+SK_COLS = ["playerId", "gameId", "gameDate", "skaterFullName", "teamAbbrev", "opponentTeamAbbrev", "homeRoad",
+           "positionCode", "goals", "assists", "points", "shots", "ppPoints", "timeOnIce", "ppTimeOnIce"]
+GL_COLS = ["playerId", "gameId", "gameDate", "goalieFullName", "teamAbbrev", "opponentTeamAbbrev",
+           "gamesStarted", "shotsAgainst", "saves", "goalsAgainst", "timeOnIce"]
+PP_COLS = ["gameId", "gameDate", "team", "ppGoals", "ppOpps", "ppGoalsAgainst", "timesShorthanded"]
+FINAL = ("OFF", "FINAL")
 
-    def windowed(path):  # the API silently caps a response at 10,000 rows, so ask 10 days at a time
-        rows, d0, end = [], dt.date.fromisoformat(since), dt.date.fromisoformat(until)
-        while d0 <= end:
-            d1 = min(d0 + dt.timedelta(days=9), end)
-            cay = f'seasonId={sid} and gameTypeId=2 and gameDate>="{d0}" and gameDate<="{d1} 23:59:59"'
-            got = stats_query(path, cay, True, sort=srt)
-            if len(got) >= 10000:
-                raise RuntimeError(f"{path} window {d0}..{d1} hit the 10,000-row cap")
-            rows += got
-            d0 = d1 + dt.timedelta(days=1)
-        return pd.DataFrame(rows)
 
-    summ = windowed("skater/summary")
-    toi = windowed("skater/timeonice")
-    if len(summ):
-        keep = ["playerId", "gameId", "gameDate", "skaterFullName", "teamAbbrev", "opponentTeamAbbrev",
-                "homeRoad", "positionCode", "goals", "assists", "points", "shots", "ppPoints"]
-        new = summ[keep].merge(toi[["playerId", "gameId", "timeOnIce", "ppTimeOnIce"]],
-                               on=["playerId", "gameId"], how="left")
-        sk = pd.concat([sk, new]).drop_duplicates(["playerId", "gameId"], keep="last")
-        sk.to_csv(fs, index=False)
+def secs(mmss):
+    m, x = str(mmss).split(":")
+    return int(m) * 60 + int(x)
 
-    gsum = windowed("goalie/summary")
-    if len(gsum):
-        keep = ["playerId", "gameId", "gameDate", "goalieFullName", "teamAbbrev", "opponentTeamAbbrev",
-                "gamesStarted", "shotsAgainst", "saves", "goalsAgainst", "timeOnIce"]
-        gl = pd.concat([gl, gsum[keep]]).drop_duplicates(["playerId", "gameId"], keep="last")
-        gl.to_csv(fg, index=False)
+
+class _Rows(html.parser.HTMLParser):
+    """Text of each table row's own cells (the NHL reports nest tables)."""
+    def __init__(self):
+        super().__init__()
+        self.stack, self.rows = [], []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "tr":
+            self.stack.append([])
+        elif tag in ("td", "th") and self.stack:
+            self.stack[-1].append("")
+
+    def handle_endtag(self, tag):
+        if tag == "tr" and self.stack:
+            self.rows.append([" ".join(c.split()) for c in self.stack.pop()])
+
+    def handle_data(self, data):
+        if self.stack and self.stack[-1]:
+            self.stack[-1][-1] += data
+
+
+def parse_event_summary(text):
+    """{("away"|"home", sweater number): (total TOI, PP TOI)} in seconds. Raises if the layout is not as expected."""
+    p = _Rows()
+    p.feed(text)
+    out, side, sub = {}, -1, 0
+    for r in p.rows:
+        if len(r) > 7 and r[1:4] == ["G", "A", "P"]:
+            side += 1
+        elif r == ["TOT", "SHF", "AVG", "PP", "SH", "EV"]:
+            sub += 1
+        elif side in (0, 1) and len(r) == 25 and r[0].isdigit() and r[1] in ("C", "L", "R", "D") and r[9]:
+            out[("away", "home")[side], int(r[0])] = (secs(r[9]), secs(r[12] or "0:00"))
+    if side != 1 or sub != 2 or len(out) < 30:
+        raise ValueError(f"event summary layout not recognised ({side + 1} teams, {len(out)} skaters)")
+    return out
+
+
+def parse_boxscore(d, names, pp_toi=None):
+    """Skater and goalie rows in the same format as the stored logs. pp_toi: parse_event_summary() or None."""
+    sk, gl = [], []
+    for side, other, hr in (("away", "home", "R"), ("home", "away", "H")):
+        team, opp = d[f"{side}Team"]["abbrev"], d[f"{other}Team"]["abbrev"]
+        st = d["playerByGameStats"][f"{side}Team"]
+        base = {"gameId": d["id"], "gameDate": d["gameDate"], "teamAbbrev": team, "opponentTeamAbbrev": opp}
+        for p in st["forwards"] + st["defense"]:
+            toi, pp = secs(p["toi"]), None
+            if pp_toi is not None:
+                es = pp_toi.get((side, p["sweaterNumber"]))
+                if es is not None and abs(es[0] - toi) <= 60:   # same player: total ice time agrees
+                    pp = es[1]
+                elif toi == 0:
+                    pp = 0
+            sk.append({**base, "playerId": p["playerId"], "homeRoad": hr, "positionCode": p["position"],
+                       "skaterFullName": names.get(p["playerId"], p["name"]["default"]),
+                       "goals": p["goals"], "assists": p["assists"], "points": p["points"], "shots": p["sog"],
+                       "ppPoints": None, "timeOnIce": toi, "ppTimeOnIce": pp})
+        for p in st["goalies"]:
+            if secs(p["toi"]) == 0:
+                continue
+            gl.append({**base, "playerId": p["playerId"],
+                       "goalieFullName": names.get(p["playerId"], p["name"]["default"]),
+                       "gamesStarted": int(bool(p["starter"])), "shotsAgainst": p["shotsAgainst"],
+                       "saves": p["saves"], "goalsAgainst": p["goalsAgainst"], "timeOnIce": secs(p["toi"])})
+    if len(sk) < 30 or sum(g["gamesStarted"] for g in gl) != 2:
+        raise ValueError(f"box score incomplete ({len(sk)} skaters, {sum(g['gamesStarted'] for g in gl)} starters)")
     return sk, gl
 
 
-def prior_skater_agg(prior_sid):
-    f = DATA / prior_sid / "skater_agg.csv"
-    if f.exists():
-        return pd.read_csv(f)
-    f.parent.mkdir(parents=True, exist_ok=True)
-    cay = f"seasonId={prior_sid} and gameTypeId=2"
-    s = pd.DataFrame(stats_query("skater/summary", cay, False, is_agg=True))
-    t = pd.DataFrame(stats_query("skater/timeonice", cay, False, is_agg=True))
-    df = s[["playerId", "skaterFullName", "positionCode", "gamesPlayed", "goals", "assists", "points",
-            "shots", "timeOnIcePerGame"]].merge(t[["playerId", "ppTimeOnIcePerGame"]], on="playerId", how="left")
-    df.to_csv(f, index=False)
+def parse_powerplay(d, gid, date, away, home):
+    v = next(x for x in d["teamGameStats"] if x["category"] == "powerPlay")
+    (ag, ao), (hg, ho) = ([int(n) for n in v[k].split("/")] for k in ("awayValue", "homeValue"))
+    return [dict(zip(PP_COLS, (gid, date, away, ag, ao, hg, ho))), dict(zip(PP_COLS, (gid, date, home, hg, ho, ag, ao)))]
+
+
+def stored(sid, name, cols, today):
+    """A saved per-game table, before today. Test mode starts from the real data so it needn't rebuild the season."""
+    for f in (DATA / sid / name, ROOT / "data" / sid / name):
+        if f.exists():
+            d = pd.read_csv(f)
+            return d[d["gameDate"].astype(str) < today].reset_index(drop=True)
+    return pd.DataFrame(columns=cols)
+
+
+def completed(games, today):
+    if not len(games):
+        return games
+    return games[(games["date"] < today) & games["state"].isin(FINAL)].sort_values(["date", "gameId"])
+
+
+def update_logs(sid, games, ros, today):
+    """Add every finished game that is missing, and re-read the last few days for corrections."""
+    folder = DATA / sid
+    folder.mkdir(parents=True, exist_ok=True)
+    sk, gl = stored(sid, "skater_games.csv", SK_COLS, today), stored(sid, "goalie_games.csv", GL_COLS, today)
+    names = {**dict(zip(sk["playerId"], sk["skaterFullName"])), **dict(zip(gl["playerId"], gl["goalieFullName"])),
+             **(dict(zip(ros["playerId"], ros["name"])) if len(ros) else {})}
+    recent = (dt.date.fromisoformat(today) - dt.timedelta(days=REFRESH_DAYS)).isoformat()
+    complete = set(sk["gameId"]) & set(gl["gameId"])
+    no_pp = set(sk.loc[sk["ppTimeOnIce"].isna(), "gameId"])
+    old = {(r.playerId, r.gameId): (r.ppPoints, r.ppTimeOnIce) for r in sk.itertuples()}
+    new_s, new_g, failed, pp_missing = [], [], [], []
+    for g in completed(games, today).itertuples():
+        if g.gameId in complete and g.gameId not in no_pp and g.date < recent:
+            continue
+        try:
+            box = fetch(f"{WEB}/gamecenter/{g.gameId}/boxscore")
+            if box.get("gameState") not in FINAL:   # this feed sometimes serves an old mid-game copy
+                box = fetch(f"{WEB}/gamecenter/{g.gameId}/boxscore?v=2")
+            if box.get("gameState") not in FINAL:
+                raise ValueError(f"box score still says {box.get('gameState')}")
+            try:
+                es = parse_event_summary(fetch(f"{REPORTS}/{sid}/ES{str(g.gameId)[4:]}.HTM", kind="text"))
+            except Exception as e:
+                es = None
+                print(f"event summary {g.gameId}: {e}")
+            s_rows, g_rows = parse_boxscore(box, names, es)
+        except Exception as e:
+            print(f"box score {g.gameId}: {e}")
+            if g.gameId not in complete:
+                failed.append(g.gameId)
+            continue
+        for r in s_rows:   # keep values already stored that this source can't give
+            o = old.get((r["playerId"], r["gameId"]))
+            if o is not None:
+                r["ppPoints"] = o[0]
+                if r["ppTimeOnIce"] is None:
+                    r["ppTimeOnIce"] = o[1]
+        if any(pd.isna(r["ppTimeOnIce"]) for r in s_rows):
+            pp_missing.append(g.gameId)
+        new_s += s_rows
+        new_g += g_rows
+    done = {r["gameId"] for r in new_s}
+    if done:
+        sk = pd.concat([d for d in (sk[~sk["gameId"].isin(done)], pd.DataFrame(new_s)[SK_COLS]) if len(d)])
+        gl = pd.concat([d for d in (gl[~gl["gameId"].isin(done)], pd.DataFrame(new_g)[GL_COLS]) if len(d)])
+        sk = sk.sort_values(["gameDate", "playerId"], ignore_index=True)
+        gl = gl.sort_values(["gameDate", "playerId"], ignore_index=True)
+    for c in ("ppPoints", "ppTimeOnIce"):
+        sk[c] = pd.array(pd.to_numeric(sk[c]), dtype="Int64")
+    sk.to_csv(folder / "skater_games.csv", index=False)
+    gl.to_csv(folder / "goalie_games.csv", index=False)
+    print(f"box scores read {len(done)}, failed {len(failed)}, without PP ice time {len(pp_missing)}")
+    if failed:
+        ERRORS.append(f"{len(failed)} finished game(s) missing from the logs: {failed[:10]}")
+    if pp_missing:
+        WARNINGS.append(f"PP ice time missing for {len(pp_missing)} game(s), each player's average used: {pp_missing[:10]}")
+    # a missing PP time is estimated for this run only (never saved) from the player's other games
+    pp = sk["ppTimeOnIce"].astype(float)
+    sk["ppTimeOnIce"] = pp.fillna(pp.groupby(sk["playerId"]).transform("mean")).fillna(0.0)
+    return sk, gl
+
+
+def update_powerplay(sid, games, today):
+    """Power-play goals and opportunities per team per game. The first run reads the whole season so far."""
+    df = stored(sid, "team_pp_games.csv", PP_COLS, today)
+    recent = (dt.date.fromisoformat(today) - dt.timedelta(days=REFRESH_DAYS)).isoformat()
+    have, rows, failed = set(df["gameId"]), [], []
+    for g in completed(games, today).itertuples():
+        if g.gameId in have and g.date < recent:
+            continue
+        try:
+            rows += parse_powerplay(fetch(f"{WEB}/gamecenter/{g.gameId}/right-rail"), g.gameId, g.date, g.away, g.home)
+        except Exception as e:
+            print(f"power play {g.gameId}: {e}")
+            if g.gameId not in have:
+                failed.append(g.gameId)
+            if len(failed) >= 15 and not rows:
+                failed.append("stopped early")
+                break
+    if rows:
+        new = pd.DataFrame(rows)[PP_COLS]
+        df = pd.concat([d for d in (df[~df["gameId"].isin(new["gameId"])], new) if len(d)])
+        df = df.sort_values(["gameDate", "gameId", "team"], ignore_index=True)
+    df.to_csv(DATA / sid / "team_pp_games.csv", index=False)
+    print(f"power-play games read {len(rows) // 2}, failed {len(failed)}")
+    if failed:
+        WARNINGS.append(f"PP%/PK% missing {len(failed)} game(s): {failed[:10]}")
     return df
 
 
-def team_summary(sid, id2abbr):
-    rows = stats_query("team/summary", f"seasonId={sid} and gameTypeId=2", False)
-    df = pd.DataFrame(rows)
-    if not len(df):
-        return pd.DataFrame(columns=["team", "gp", "w", "l", "otl", "pp", "pk"])
-    df["team"] = df["teamId"].map(id2abbr)
-    return pd.DataFrame({"team": df["team"], "gp": df["gamesPlayed"], "w": df["wins"], "l": df["losses"],
-                         "otl": df["otLosses"], "pp": df["powerPlayPct"] * 100, "pk": df["penaltyKillPct"] * 100})
+def pp_pct(df):
+    """PP% and PK% per team from per-game rows."""
+    t = df.groupby("team")[PP_COLS[3:]].sum().astype(float)
+    return pd.DataFrame({"pp": 100 * t["ppGoals"] / t["ppOpps"].replace(0, np.nan),
+                         "pk": 100 * (1 - t["ppGoalsAgainst"] / t["timesShorthanded"].replace(0, np.nan))}).reset_index()
+
+
+def prior_file(prior_sid, name):
+    return next((f for f in (DATA / prior_sid / name, ROOT / "data" / prior_sid / name) if f.exists()), None)
+
+
+def prior_skater_agg(prior_sid):
+    f = prior_file(prior_sid, "skater_agg.csv")
+    if f:
+        return pd.read_csv(f)
+    logs = prior_file(prior_sid, "skater_games.csv")   # first build of a new season: add up last season's logs
+    if not logs:
+        raise RuntimeError(f"no {prior_sid} skater data saved")
+    g = pd.read_csv(logs).sort_values("gameDate").groupby("playerId")
+    df = g.agg(skaterFullName=("skaterFullName", "last"), positionCode=("positionCode", "last"),
+               gamesPlayed=("gameId", "nunique"), goals=("goals", "sum"), assists=("assists", "sum"),
+               points=("points", "sum"), shots=("shots", "sum"), timeOnIcePerGame=("timeOnIce", "mean"),
+               ppTimeOnIcePerGame=("ppTimeOnIce", "mean")).reset_index()
+    (DATA / prior_sid).mkdir(parents=True, exist_ok=True)
+    df.to_csv(DATA / prior_sid / "skater_agg.csv", index=False)
+    return df
+
+
+def prior_team_pp(prior_sid):
+    f = prior_file(prior_sid, "team_pp.csv")
+    if f:
+        return pd.read_csv(f)
+    f = prior_file(prior_sid, "team_pp_games.csv")
+    if not f:
+        raise RuntimeError(f"no {prior_sid} team PP/PK data saved")
+    return pp_pct(pd.read_csv(f))
 
 
 # ---------------------------------------------------------------- goalies
@@ -403,7 +568,7 @@ def skater_table(sk, prior, ros):
     extra = extra[~extra["playerId"].isin(base["playerId"])]
     if len(extra):
         extra = extra.assign(pos=extra["playerId"].map(cur["pos"]), name=extra["playerId"].map(cur["name"]))
-    df = pd.concat([base, extra]).drop_duplicates("playerId")
+    df = pd.concat([base, extra]).drop_duplicates("playerId").reset_index(drop=True)
     df = df.join(cur.drop(columns=["name", "pos", "team"]), on="playerId")
     pr = prior.set_index("playerId")
     df["p_gp"] = df["playerId"].map(pr["gamesPlayed"]).fillna(0)
@@ -526,7 +691,7 @@ README_NOTES = [
                     "top-4 D, depth. PP1 = top 5 on the team by power-play time. Trend compares the last 10 games "
                     "with the player's baseline; labels explain whether a streak is backed by more ice time and shots "
                     "or by shooting luck. Trends are context only for the moneyline model."),
-    ("Sources", "NHL stats API and NHL web API (api.nhle.com, api-web.nhle.com); MoneyPuck season summaries "
+    ("Sources", "NHL web API and NHL.com event summaries (api-web.nhle.com, www.nhl.com); MoneyPuck season summaries "
                 "(moneypuck.com/data.htm)."),
 ]
 
@@ -572,13 +737,14 @@ def main():
     start_year, sid, prior_sid = season_ids(today)
     print(f"build {now_pt:%Y-%m-%d %H:%M} PT, season {sid}, prior {prior_sid}")
 
-    teams = team_list()
-    id2abbr = {t["id"]: t["triCode"] for t in fetch(f"{STATS}/team")["data"]}
+    table = standings()
+    teams = list(table["team"])
     games, per_team = club_schedules(teams, sid)
     ros = rosters(teams)
-    sk, gl = update_logs(sid, start_year, today.isoformat())
+    sk, gl = update_logs(sid, games, ros, today.isoformat())
     prior = prior_skater_agg(prior_sid)
-    ts_cur, ts_pri = team_summary(sid, id2abbr), team_summary(prior_sid, id2abbr)
+    ts_cur = table.merge(pp_pct(update_powerplay(sid, games, today.isoformat())), on="team", how="left")
+    ts_pri = prior_team_pp(prior_sid)
     mp_cur_t = moneypuck(start_year, "teams", cache_ok=False)
     mp_pri_t = moneypuck(start_year - 1, "teams", cache_ok=True)
     mp_cur_g = moneypuck(start_year, "goalies", cache_ok=False)
@@ -597,12 +763,17 @@ def main():
     future = games[games["date"] >= today.isoformat()]["date"] if len(games) else pd.Series(dtype=str)
     meta = {"data_through": through, "built_pt": f"{now_pt:%Y-%m-%d %H:%M}", "season": sid,
             "games_played": played, "next_game_date": future.min() if len(future) else None,
-            "moneypuck_current_season": mp_cur_t is not None}
+            "moneypuck_current_season": mp_cur_t is not None,
+            "status": "incomplete" if ERRORS else "ok", "problems": ERRORS + WARNINGS}
     write_outputs(meta, {"Schedule": sched, "Goalies": goalies, "Teams": team_tab, "Skaters": skaters})
     import subprocess
     subprocess.run([sys.executable, str(pathlib.Path(__file__).with_name("render_page.py")), str(OUT)], check=True)
     print(json.dumps(meta))
     print(f"rows: schedule {len(sched)}, goalies {len(goalies)}, teams {len(team_tab)}, skaters {len(skaters)}")
+    for m in ERRORS + WARNINGS:
+        print("PROBLEM:", m)
+    if ERRORS:   # everything that could be updated has been written; mark the job failed so it gets noticed
+        sys.exit(1)
 
 
 if __name__ == "__main__":
