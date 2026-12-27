@@ -30,6 +30,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install --quiet pandas openpyxl
       - name: Build
+        id: build
         run: |
           set -o pipefail
           mkdir -p "$OUT_DIR"
@@ -41,5 +42,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for p in data output test; do if [ -e "$p" ]; then git add -A "$p"; fi; done
           git diff --cached --quiet && exit 0
-          git commit -m "Daily data build ${BUILD_DATE:-$(date -u +%F)}"
+          label="Daily data build"
+          if [ "${{ steps.build.outcome }}" != "success" ]; then label="FAILED data build (see run_log.txt)"; fi
+          git commit -m "$label ${BUILD_DATE:-$(date -u +%F)}"
           git pull --rebase --quiet && git push
