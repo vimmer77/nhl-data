@@ -191,7 +191,7 @@ M. DiMarsico,COL,C,Depth (no NHL data),,no NHL data,0.0,0.0,1,0,1,1,0,7.0,0.0,1,
 F. Lysell,COL,R,Depth (no NHL data),,no NHL data,0.0,0.0,1,0,0,0,1,6.8,0.0,1,0,0,1,Not enough games,,0,0.0,8482763
 Wyatt Johnston,DAL,C,Top-line C,Yes,last games,20.2,3.0,37,23,24,47,119,19.8,3.3,10,12,17,39,Hot – shooting luck,17 pts vs 11.2 expected in last 10; TOI +0.5 min/gm; PP -0.4 min/gm; shots/gm x1.36; shots per TOI x1.33; goals vs shooting% +6.0,82,20.1,8482740
 Miro Heiskanen,DAL,D,Top-pair D,Yes,last games,25.2,3.1,34,7,17,24,66,25.5,3.1,10,0,4,24,Cold – shots steady,4 pts vs 8.2 expected in last 10; TOI -0.3 min/gm; PP -0.1 min/gm; shots/gm x1.32; shots per TOI x1.34; goals vs shooting% -2.9,77,25.5,8480036
-Thomas Harley,DAL,D,Top-pair D,,last games,24.2,1.1,39,4,19,23,75,24.8,1.4,10,1,6,23,Neutral,6 pts vs 5.6 expected in last 10; TOI -0.7 min/gm; PP -0.4 min/gm; shots/gm x1.29; shots per TOI x1.33; goals vs shooting% -0.3,70,23.1,8481581
+Thomas Harley,DAL,D,Top-pair D,,last games,24.2,1.1,39,4,19,23,75,24.8,1.4,10,1,6,23,Neutral,6 pts vs 5.6 expected in last 10; TOI -0.8 min/gm; PP -0.4 min/gm; shots/gm x1.29; shots per TOI x1.33; goals vs shooting% -0.3,70,23.1,8481581
 Mikko Rantanen,DAL,R,Top-6 F,Yes,last games,18.5,3.3,34,17,25,42,75,19.7,3.5,10,7,14,29,Neutral,14 pts vs 10.8 expected in last 10; TOI -1.7 min/gm; PP -0.4 min/gm; shots/gm x1.45; shots per TOI x1.58; goals vs shooting% +1.3,64,20.2,8478420
 Justin Hryckowian,DAL,C,Top-6 F,,last games,18.1,1.6,39,4,11,15,47,15.8,1.4,10,1,7,13,Hot – usage-backed,7 pts vs 3.4 expected in last 10; TOI +3.2 min/gm; PP +0.4 min/gm; shots/gm x1.12; shots per TOI x0.92; goals vs shooting% -0.2,81,13.3,8484829
 Jason Robertson,DAL,L,Top-6 F,Yes,last games,17.7,3.2,36,19,26,45,124,19.3,3.4,10,5,12,39,Neutral,12 pts vs 11.0 expected in last 10; TOI -2.3 min/gm; PP -0.4 min/gm; shots/gm x1.16; shots per TOI x1.31; goals vs shooting% -1.3,82,20.3,8480027
@@ -261,7 +261,7 @@ Max Jones,EDM,L,Depth F,,last games,6.4,0.0,16,0,0,0,8,7.8,0.1,10,0,0,3,Not enou
 Shakir Mukhamadullin,EDM,D,Depth D,,last games,13.9,0.0,31,1,1,2,19,14.6,0.1,10,0,0,7,Neutral,0 pts vs 1.4 expected in last 10; TOI -1.9 min/gm; PP -0.0 min/gm; shots/gm x0.94; shots per TOI x1.07; goals vs shooting% -0.7,50,17.1,8482166
 Jake Walman,EDM,D,Depth D,,last games,13.2,0.5,21,0,1,1,29,13.7,0.6,10,0,0,17,Neutral,0 pts vs 2.3 expected in last 10; TOI -4.5 min/gm; PP -0.2 min/gm; shots/gm x1.04; shots per TOI x1.39; goals vs shooting% -1.2,53,18.8,8478013
 Ty Emberson,EDM,D,Depth D,,last games,12.2,0.0,34,0,3,3,22,12.3,0.0,10,0,1,8,Neutral,1 pts vs 1.0 expected in last 10; TOI -1.4 min/gm; PP +0.0 min/gm; shots/gm x1.32; shots per TOI x1.47; goals vs shooting% -0.1,72,15.5,8480834
-J. Brown,EDM,D,Depth (no NHL data),,no NHL data,0.0,0.0,1,0,0,0,0,8.7,0.0,1,0,0,0,Not enough games,,0,0.0,8477384
+Joshua Brown,EDM,D,Depth (no NHL data),,no NHL data,0.0,0.0,1,0,0,0,0,8.7,0.0,1,0,0,0,Not enough games,,0,0.0,8477384
 Sam Reinhart,FLA,C,Top-line C,Yes,last games,21.0,4.3,40,19,19,38,118,20.4,4.4,10,6,11,33,Neutral,11 pts vs 9.4 expected in last 10; TOI +0.9 min/gm; PP -0.1 min/gm; shots/gm x1.16; shots per TOI x1.11; goals vs shooting% +1.0,64,21.3,8477933
 Seth Jones,FLA,D,Top-pair D,Yes,last games,24.6,4.2,40,7,31,38,90,24.4,4.2,10,3,9,26,Neutral,9 pts vs 9.7 expected in last 10; TOI +0.1 min/gm; PP +0.0 min/gm; shots/gm x1.22; shots per TOI x1.21; goals vs shooting% +1.4,52,23.7,8477495
 Gustav Forsling,FLA,D,Top-pair D,,last games,22.3,0.2,39,4,6,10,65,21.6,0.3,10,2,6,21,Hot – mixed,6 pts vs 1.6 expected in last 10; TOI +0.8 min/gm; PP -0.2 min/gm; shots/gm x1.39; shots per TOI x1.34; goals vs shooting% +1.1,80,22.6,8478055
@@ -632,6 +632,7 @@ Colton Sissons,TOR,C,Depth F,,last games,14.2,0.1,35,5,6,11,34,14.6,0.1,10,1,2,1
 Nick Paul,TOR,L,Depth F,,last games,13.5,0.6,42,5,8,13,54,15.5,0.7,10,1,2,12,Neutral,2 pts vs 2.9 expected in last 10; TOI -2.6 min/gm; PP -0.2 min/gm; shots/gm x0.91; shots per TOI x1.09; goals vs shooting% -0.1,51,13.7,8477426
 Teddy Blueger,TOR,C,Depth F,,last games,12.6,0.0,42,4,4,8,50,13.1,0.0,10,0,1,11,Neutral,1 pts vs 2.1 expected in last 10; TOI -0.6 min/gm; PP -0.0 min/gm; shots/gm x0.90; shots per TOI x0.95; goals vs shooting% -1.1,35,16.5,8476927
 Miles Wood,TOR,L,Depth F,,last season,11.9,0.0,0,0,0,0,0,,,0,0,0,0,Not enough games,,54,11.9,8477425
+Aatu Räty,TOR,C,Depth F,,last games,11.3,0.1,7,1,0,1,7,11.3,0.1,7,1,1,7,Not enough games,,66,12.0,8482691
 Brandon Duhaime,TOR,L,Depth F,,last games,10.9,0.0,42,4,4,8,42,11.5,0.0,10,2,2,14,Neutral,2 pts vs 1.7 expected in last 10; TOI -0.8 min/gm; PP -0.0 min/gm; shots/gm x1.60; shots per TOI x1.72; goals vs shooting% +1.0,82,11.1,8479520
 Dakota Joshua,TOR,C,Depth F,,last games,10.1,0.1,24,2,2,4,17,10.8,0.1,10,0,1,5,Neutral,1 pts vs 2.5 expected in last 10; TOI -1.8 min/gm; PP -0.1 min/gm; shots/gm x0.55; shots per TOI x0.64; goals vs shooting% -0.9,55,12.2,8478057
 Zack MacEwen,TOR,R,Depth F,,last games,9.6,0.0,24,3,3,6,24,8.9,0.0,10,1,2,9,Not enough baseline,,3,6.3,8479772
