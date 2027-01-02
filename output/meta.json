@@ -1,9 +1,9 @@
 {
- "data_through": "2026-12-31",
- "built_pt": "2027-01-01 15:42",
+ "data_through": "2027-01-01",
+ "built_pt": "2027-01-02 07:22",
  "season": "20262027",
- "games_played": 649,
- "next_game_date": "2027-01-01",
+ "games_played": 654,
+ "next_game_date": "2027-01-02",
  "moneypuck_current_season": true,
  "status": "ok",
  "problems": []
